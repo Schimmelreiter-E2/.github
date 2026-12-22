@@ -7,7 +7,7 @@ Softcams, plugins and build tools for Linux receivers running **Enigma2**, mostl
 | Repository | What it is |
 |---|---|
 | **[oscam-smod](https://github.com/Schimmelreiter-E2/oscam-smod)** | OSCam with a modern web interface, kept in line with the latest trunk |
-| **[s3_releases](https://github.com/Schimmelreiter-E2/s3_releases)** | Simplebuild 3 with my changes, for building OSCam yourself |
+| **[simplebuild4](https://github.com/Schimmelreiter-E2/simplebuild4)** | SimpleBuild 4 (s4) with my changes, for building OSCam yourself for almost any platform |
 | **[shellinabox](https://github.com/Schimmelreiter-E2/shellinabox)** | Shell In A Box, a terminal in your web browser |
 
 ### Forks for openATV and OE-Alliance
